@@ -227,12 +227,12 @@ main{display:grid;grid-template-columns:1fr 46vh;gap:1.6rem;min-height:0}
 <script>
 "use strict";
 /* ================= CONFIG ================= */
-// Vaste locaties: kies via de locatienaam bovenaan, toets L of 1-4, of ?loc=melle
+// Vaste locaties: kies via de locatienaam bovenaan, toets L of 1-4, of ?loc=kortrijk
 const PRESETS = {
   sleidinge: {name:"Sleidinge", lat:51.1247, lon:3.6658, apts:"EBOS,EBBR,EBAW"},
   tiegem:    {name:"Tiegem",    lat:50.8090, lon:3.4748, apts:"LFQQ,EBOS,EBBR"},
   gent:      {name:"Gent",      lat:51.0543, lon:3.7174, apts:"EBOS,EBBR,EBAW"},
-  melle:     {name:"Melle",     lat:51.0023, lon:3.8053, apts:"EBOS,EBBR,EBAW"},
+  kortrijk:  {name:"Kortrijk",  lat:50.8280, lon:3.2650, apts:"LFQQ,EBOS,EBBR"},
   ursel:     {name:"Ursel EBUL", lat:51.1442, lon:3.4756, apts:"EBOS,EBBR,EBAW", r:10}   // AIP-coördinaten, kleinere straal voor de circuit
 };
 for (const k in PRESETS) PRESETS[k].r = PRESETS[k].r || 25;

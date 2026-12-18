@@ -10,7 +10,7 @@
 //
 // GEDEELDE AANVRAAG: GET https://<worker>/shared
 // Haalt één keer per ~12 s alle vliegtuigen binnen 60 km van SHARED op (dekt Sleidinge, Tiegem, Gent,
-// Melle en Ursel met hun straal) en geeft dat aan elk scherm. Bron: adsb.lol + FlyItalyADSB samengevoegd, anders OpenSky.
+// Kortrijk en Ursel met hun straal) en geeft dat aan elk scherm. Bron: adsb.lol + FlyItalyADSB samengevoegd, anders OpenSky.
 const SHARED = { lat: 50.98, lon: 3.64, km: 60 };
 const ALLOW = [
   "api.adsb.lol", "opendata.adsb.fi", "api.airplanes.live",
